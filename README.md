@@ -1,5 +1,5 @@
 <img width="920" height="640" alt="Screenshot 2026-12-06 234652" src="https://github.com/user-attachments/assets/9cdfc10f-b621-4af9-8aec-c063e9cf1c95" />
-<img width="920" height="640" alt="Screenshot 2026-12-06 234855" src="https://github.com/user-attachments/assets/72233c81-8e1c-4f2c-a26c-a6c39827d9e6" />
+<img width="921" height="641" alt="Screenshot 2026-12-06 235048" src="https://github.com/user-attachments/assets/004bcd81-ee44-4de5-8ca4-a5e73854ddcc" />
 
 Olivia Amelinda Deaputri
 L0125027
