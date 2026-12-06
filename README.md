@@ -2,12 +2,12 @@ Olivia Amelinda Deaputri
 L0125027
 Informatika C 2025
 
-# Wishlist Well — Java GUI
+# Wishing Well — Java GUI
 
 Aplikasi sederhana pendataan wishlist dengan tampilan GUI (Swing).
 
 ## Struktur File
-- `Wishlist.java` = model 1 item wishlist (nama, harga) + konversi ke dandari CSV.
+- `Wishlist.java` = model 1 item wishlist (nama, harga) + konversi ke dan dari CSV.
 - `WishlistException.java` = exception khusus untuk data yang tidak valid.
 - `WishlistManager.java` = logika CRUD, penyimpanan `ArrayList` (collections), file I/O CSV, pengurutan berdasarkan harga, dan saran wishlist sesuai budget.
 - `WishlistApp.java` = tampilan GUI utama (form, tabel, tombol-tombol).
